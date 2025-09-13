@@ -32,8 +32,8 @@
 		C5F4B1682E75F660000D88C6 = {
 			isa = PBXGroup;
 			children = (
-				C5F4B1732E75F660000D88C6 /* EstudoAcessibilidade */,
 				C5F4B1722E75F660000D88C6 /* Products */,
+				C5F4B1732E75F660000D88C6 /* EstudoAcessibilidade */,
 			);
 			sourceTree = "<group>";
 		};
